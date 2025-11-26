@@ -1,0 +1,36 @@
+# LLM and Agent Framework
+langchain
+langchain-groq
+langgraph
+langchain-community
+
+# Vector Store and Embeddings
+faiss-cpu
+sentence-transformers
+
+# Data Processing
+pandas
+numpy
+networkx
+
+# API and Web Framework
+fastapi
+uvicorn
+streamlit
+pydantic
+
+# Environment and Utilities
+python-dotenv
+
+# Database
+# sqlite3  # built-in with Python
+
+# Logging
+# built-in logging module
+
+# Evaluation Metrics
+scikit-learn
+nltk
+
+# HTTP requests (if needed)
+requests

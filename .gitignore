@@ -1,0 +1,4 @@
+./config/.env
+./outputs/logs
+.env
+*.env
