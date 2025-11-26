@@ -164,10 +164,3 @@ The codebase follows Python best practices:
 - Entry point scripts for easy execution
 - Proper import paths using `src.module.submodule`
 
-## License
-
-[Your License Here]
-
-## Contact
-
-[Your Contact Information]
