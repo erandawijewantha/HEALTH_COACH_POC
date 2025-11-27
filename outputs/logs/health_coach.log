@@ -2254,3 +2254,277 @@ Sample data:
 2025-11-27 01:05:12,012 - health_coach - INFO - Found 374 unique person IDs
 2025-11-27 01:05:12,017 - health_coach - INFO - Retrieved 1 rows from database
 2025-11-27 01:05:12,018 - health_coach - INFO - Retrieved profile for person_id 1
+2025-11-27 10:15:30,416 - health_coach - ERROR - Error connecting to API: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000161BF698450>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-11-27 10:15:32,459 - health_coach - ERROR - Health check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /health (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000161E12A5650>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-11-27 10:15:34,516 - health_coach - ERROR - Error getting person IDs: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /person_ids (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000161E12A7F90>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-11-27 10:20:00,235 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:20:00,239 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:20:00,239 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:20:00,251 - health_coach - INFO - Profile request for person_id 1
+2025-11-27 10:20:00,263 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:20:00,263 - health_coach - INFO - Retrieved profile for person_id 1
+2025-11-27 10:20:22,244 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:20:22,253 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:20:22,255 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:20:22,275 - health_coach - INFO - Profile request for person_id 1
+2025-11-27 10:20:22,275 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:20:22,275 - health_coach - INFO - Retrieved profile for person_id 1
+2025-11-27 10:20:22,820 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:20:22,849 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:20:22,851 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:20:22,882 - health_coach - INFO - Profile request for person_id 1
+2025-11-27 10:20:22,882 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:20:22,882 - health_coach - INFO - Retrieved profile for person_id 1
+2025-11-27 10:20:22,903 - health_coach - INFO - Received query from person_id 1: i have fever
+2025-11-27 10:20:22,903 - health_coach - INFO - Running health coach agent for person_id 1
+2025-11-27 10:20:22,903 - health_coach - INFO - User query: i have fever
+2025-11-27 10:20:22,903 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:20:22,903 - health_coach - INFO - Retrieved profile for person_id 1
+2025-11-27 10:20:22,903 - health_coach - INFO - Building agent workflow graph
+2025-11-27 10:20:22,914 - health_coach - INFO - Agent workflow graph built successfully
+2025-11-27 10:20:22,914 - health_coach - INFO - Analyzer node started
+2025-11-27 10:20:24,370 - health_coach - INFO - Analyzer reasoning generated: 2030 chars
+2025-11-27 10:20:24,374 - health_coach - INFO - Retriever node started
+2025-11-27 10:20:24,374 - health_coach - INFO - Identified entities: ['sleep', 'stress', 'nutrition', 'hydration', 'heart']
+2025-11-27 10:20:24,375 - health_coach - INFO - RAG tool called with query: i have fever...
+2025-11-27 10:20:24,415 - health_coach - INFO - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-27 10:20:34,370 - health_coach - INFO - Embedding model loaded successfully
+2025-11-27 10:20:34,533 - health_coach - INFO - RAG tool retrieved 3 documents
+2025-11-27 10:20:34,533 - health_coach - INFO - Ontology tool called for entity: sleep
+2025-11-27 10:20:34,535 - health_coach - INFO - Building health ontology graph
+2025-11-27 10:20:34,535 - health_coach - INFO - Ontology built with 25 nodes and 41 edges
+2025-11-27 10:20:34,535 - health_coach - INFO - Ontology query returned 70 characters
+2025-11-27 10:20:34,535 - health_coach - INFO - Retriever reasoning generated: 1381 chars
+2025-11-27 10:20:34,535 - health_coach - INFO - Recommender node started
+2025-11-27 10:20:34,535 - health_coach - INFO - Recommendation tool called for goal: i have fever
+2025-11-27 10:20:34,581 - health_coach - INFO - User-goal similarity: 0.194
+2025-11-27 10:20:36,805 - health_coach - INFO - Recommender reasoning generated: 2298 chars
+2025-11-27 10:20:36,805 - health_coach - INFO - Recommender node completed
+2025-11-27 10:20:36,808 - health_coach - INFO - Agent workflow completed successfully
+2025-11-27 10:20:37,658 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:20:37,665 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:20:37,667 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:20:37,673 - health_coach - INFO - Profile request for person_id 7
+2025-11-27 10:20:37,673 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:20:37,679 - health_coach - INFO - Retrieved profile for person_id 7
+2025-11-27 10:21:46,762 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:21:46,771 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:21:46,771 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:21:46,805 - health_coach - INFO - Profile request for person_id 7
+2025-11-27 10:21:46,807 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:21:46,807 - health_coach - INFO - Retrieved profile for person_id 7
+2025-11-27 10:21:46,821 - health_coach - INFO - Received query from person_id 7: i have fever
+2025-11-27 10:21:46,821 - health_coach - INFO - Running health coach agent for person_id 7
+2025-11-27 10:21:46,821 - health_coach - INFO - User query: i have fever
+2025-11-27 10:21:46,828 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:21:46,828 - health_coach - INFO - Retrieved profile for person_id 7
+2025-11-27 10:21:46,828 - health_coach - INFO - Analyzer node started
+2025-11-27 10:21:48,213 - health_coach - INFO - Analyzer reasoning generated: 2582 chars
+2025-11-27 10:21:48,217 - health_coach - INFO - Retriever node started
+2025-11-27 10:21:48,217 - health_coach - INFO - Identified entities: ['sleep', 'stress', 'nutrition', 'hydration', 'fatigue']
+2025-11-27 10:21:48,217 - health_coach - INFO - RAG tool called with query: i have fever...
+2025-11-27 10:21:48,234 - health_coach - INFO - RAG tool retrieved 3 documents
+2025-11-27 10:21:48,234 - health_coach - INFO - Ontology tool called for entity: sleep
+2025-11-27 10:21:48,236 - health_coach - INFO - Ontology query returned 70 characters
+2025-11-27 10:21:48,236 - health_coach - INFO - Retriever reasoning generated: 1383 chars
+2025-11-27 10:21:48,237 - health_coach - INFO - Recommender node started
+2025-11-27 10:21:48,238 - health_coach - INFO - Recommendation tool called for goal: i have fever
+2025-11-27 10:21:48,285 - health_coach - INFO - User-goal similarity: 0.165
+2025-11-27 10:21:49,293 - health_coach - INFO - Recommender reasoning generated: 2420 chars
+2025-11-27 10:21:49,293 - health_coach - INFO - Recommender node completed
+2025-11-27 10:21:49,293 - health_coach - INFO - Agent workflow completed successfully
+2025-11-27 10:22:06,445 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:22:06,466 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:22:06,466 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:22:06,487 - health_coach - INFO - Profile request for person_id 7
+2025-11-27 10:22:06,487 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:22:06,487 - health_coach - INFO - Retrieved profile for person_id 7
+2025-11-27 10:22:06,999 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:22:07,003 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:22:07,008 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:22:07,016 - health_coach - INFO - Profile request for person_id 7
+2025-11-27 10:22:07,020 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:22:07,020 - health_coach - INFO - Retrieved profile for person_id 7
+2025-11-27 10:22:07,051 - health_coach - INFO - Received query from person_id 7: how can i improve my sleep
+2025-11-27 10:22:07,051 - health_coach - INFO - Running health coach agent for person_id 7
+2025-11-27 10:22:07,051 - health_coach - INFO - User query: how can i improve my sleep
+2025-11-27 10:22:07,053 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:22:07,053 - health_coach - INFO - Retrieved profile for person_id 7
+2025-11-27 10:22:07,057 - health_coach - INFO - Analyzer node started
+2025-11-27 10:22:09,826 - health_coach - INFO - Analyzer reasoning generated: 2164 chars
+2025-11-27 10:22:09,826 - health_coach - INFO - Retriever node started
+2025-11-27 10:22:09,826 - health_coach - INFO - Identified entities: ['sleep', 'exercise', 'stress', 'nutrition']
+2025-11-27 10:22:09,826 - health_coach - INFO - RAG tool called with query: how can i improve my sleep...
+2025-11-27 10:22:09,867 - health_coach - INFO - RAG tool retrieved 3 documents
+2025-11-27 10:22:09,867 - health_coach - INFO - Ontology tool called for entity: sleep
+2025-11-27 10:22:09,867 - health_coach - INFO - Ontology query returned 70 characters
+2025-11-27 10:22:09,867 - health_coach - INFO - Retriever reasoning generated: 1373 chars
+2025-11-27 10:22:09,867 - health_coach - INFO - Recommender node started
+2025-11-27 10:22:09,867 - health_coach - INFO - Recommendation tool called for goal: how can i improve my sleep
+2025-11-27 10:22:09,906 - health_coach - INFO - User-goal similarity: 0.420
+2025-11-27 10:22:11,058 - health_coach - INFO - Recommender reasoning generated: 2675 chars
+2025-11-27 10:22:11,058 - health_coach - INFO - Recommender node completed
+2025-11-27 10:22:11,058 - health_coach - INFO - Agent workflow completed successfully
+2025-11-27 10:22:34,633 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:22:34,638 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:22:34,645 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:22:34,678 - health_coach - INFO - Profile request for person_id 7
+2025-11-27 10:22:34,680 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:22:34,680 - health_coach - INFO - Retrieved profile for person_id 7
+2025-11-27 10:22:37,609 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:22:37,615 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:22:37,615 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:22:37,626 - health_coach - INFO - Profile request for person_id 7
+2025-11-27 10:22:37,626 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:22:37,631 - health_coach - INFO - Retrieved profile for person_id 7
+2025-11-27 10:22:37,642 - health_coach - INFO - Received query from person_id 7: how can i improve my sleep
+2025-11-27 10:22:37,642 - health_coach - INFO - Running health coach agent for person_id 7
+2025-11-27 10:22:37,642 - health_coach - INFO - User query: how can i improve my sleep
+2025-11-27 10:22:37,650 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:22:37,650 - health_coach - INFO - Retrieved profile for person_id 7
+2025-11-27 10:22:37,652 - health_coach - INFO - Analyzer node started
+2025-11-27 10:22:38,575 - health_coach - INFO - Analyzer reasoning generated: 1687 chars
+2025-11-27 10:22:38,575 - health_coach - INFO - Retriever node started
+2025-11-27 10:22:38,577 - health_coach - INFO - Identified entities: ['sleep', 'stress', 'nutrition']
+2025-11-27 10:22:38,577 - health_coach - INFO - RAG tool called with query: how can i improve my sleep...
+2025-11-27 10:22:38,594 - health_coach - INFO - RAG tool retrieved 3 documents
+2025-11-27 10:22:38,597 - health_coach - INFO - Ontology tool called for entity: sleep
+2025-11-27 10:22:38,597 - health_coach - INFO - Ontology query returned 70 characters
+2025-11-27 10:22:38,597 - health_coach - INFO - Retriever reasoning generated: 1363 chars
+2025-11-27 10:22:38,597 - health_coach - INFO - Recommender node started
+2025-11-27 10:22:38,597 - health_coach - INFO - Recommendation tool called for goal: how can i improve my sleep
+2025-11-27 10:22:38,634 - health_coach - INFO - User-goal similarity: 0.420
+2025-11-27 10:22:39,675 - health_coach - INFO - Recommender reasoning generated: 2548 chars
+2025-11-27 10:22:39,676 - health_coach - INFO - Recommender node completed
+2025-11-27 10:22:39,676 - health_coach - INFO - Agent workflow completed successfully
+2025-11-27 10:26:39,657 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:26:39,683 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:26:39,683 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:26:39,698 - health_coach - INFO - Profile request for person_id 1
+2025-11-27 10:26:39,702 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:26:39,702 - health_coach - INFO - Retrieved profile for person_id 1
+2025-11-27 10:27:05,941 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:27:05,974 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:27:05,974 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:27:06,000 - health_coach - INFO - Profile request for person_id 1
+2025-11-27 10:27:06,000 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:27:06,000 - health_coach - INFO - Retrieved profile for person_id 1
+2025-11-27 10:27:06,529 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:27:06,537 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:27:06,537 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:27:06,566 - health_coach - INFO - Profile request for person_id 1
+2025-11-27 10:27:06,570 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:27:06,572 - health_coach - INFO - Retrieved profile for person_id 1
+2025-11-27 10:27:06,586 - health_coach - INFO - Received query from person_id 1: i am little bit stress these days
+
+2025-11-27 10:27:06,586 - health_coach - INFO - Running health coach agent for person_id 1
+2025-11-27 10:27:06,586 - health_coach - INFO - User query: i am little bit stress these days
+
+2025-11-27 10:27:06,586 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:27:06,586 - health_coach - INFO - Retrieved profile for person_id 1
+2025-11-27 10:27:06,586 - health_coach - INFO - Building agent workflow graph
+2025-11-27 10:27:06,600 - health_coach - INFO - Agent workflow graph built successfully
+2025-11-27 10:27:06,602 - health_coach - INFO - Analyzer node started
+2025-11-27 10:27:08,448 - health_coach - INFO - Analyzer reasoning generated: 1969 chars
+2025-11-27 10:27:08,448 - health_coach - INFO - Retriever node started
+2025-11-27 10:27:08,448 - health_coach - INFO - Identified entities: ['sleep', 'exercise', 'stress', 'nutrition']
+2025-11-27 10:27:08,448 - health_coach - INFO - RAG tool called with query: i am little bit stress these days
+...
+2025-11-27 10:27:08,448 - health_coach - INFO - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-27 10:27:19,049 - health_coach - INFO - Embedding model loaded successfully
+2025-11-27 10:27:19,105 - health_coach - INFO - RAG tool retrieved 3 documents
+2025-11-27 10:27:19,105 - health_coach - INFO - Ontology tool called for entity: sleep
+2025-11-27 10:27:19,105 - health_coach - INFO - Building health ontology graph
+2025-11-27 10:27:19,105 - health_coach - INFO - Ontology built with 25 nodes and 41 edges
+2025-11-27 10:27:19,105 - health_coach - INFO - Ontology query returned 70 characters
+2025-11-27 10:27:19,105 - health_coach - INFO - Retriever reasoning generated: 1373 chars
+2025-11-27 10:27:19,105 - health_coach - INFO - Recommender node started
+2025-11-27 10:27:19,105 - health_coach - INFO - Recommendation tool called for goal: i am little bit stress these days
+
+2025-11-27 10:27:19,139 - health_coach - INFO - User-goal similarity: 0.277
+2025-11-27 10:27:21,889 - health_coach - INFO - Recommender reasoning generated: 2607 chars
+2025-11-27 10:27:21,889 - health_coach - INFO - Recommender node completed
+2025-11-27 10:27:21,889 - health_coach - INFO - Agent workflow completed successfully
+2025-11-27 10:27:21,903 - health_coach - ERROR - API Error: None
+2025-11-27 10:30:33,313 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:30:33,321 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:30:33,321 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:30:33,329 - health_coach - INFO - Profile request for person_id 1
+2025-11-27 10:30:33,329 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:30:33,329 - health_coach - INFO - Retrieved profile for person_id 1
+2025-11-27 10:30:46,757 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:30:46,790 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:30:46,790 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:30:46,820 - health_coach - INFO - Profile request for person_id 1
+2025-11-27 10:30:46,820 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:30:46,825 - health_coach - INFO - Retrieved profile for person_id 1
+2025-11-27 10:30:47,341 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:30:47,366 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:30:47,366 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:30:47,376 - health_coach - INFO - Profile request for person_id 1
+2025-11-27 10:30:47,376 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:30:47,383 - health_coach - INFO - Retrieved profile for person_id 1
+2025-11-27 10:30:47,408 - health_coach - INFO - Received query from person_id 1: How can i manage my stress level
+2025-11-27 10:30:47,408 - health_coach - INFO - Running health coach agent for person_id 1
+2025-11-27 10:30:47,408 - health_coach - INFO - User query: How can i manage my stress level
+2025-11-27 10:30:47,408 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:30:47,408 - health_coach - INFO - Retrieved profile for person_id 1
+2025-11-27 10:30:47,408 - health_coach - INFO - Building agent workflow graph
+2025-11-27 10:30:47,424 - health_coach - INFO - Agent workflow graph built successfully
+2025-11-27 10:30:47,424 - health_coach - INFO - Analyzer node started
+2025-11-27 10:30:48,718 - health_coach - INFO - Analyzer reasoning generated: 2118 chars
+2025-11-27 10:30:48,718 - health_coach - INFO - Retriever node started
+2025-11-27 10:30:48,718 - health_coach - INFO - Identified entities: ['sleep', 'exercise', 'stress', 'nutrition']
+2025-11-27 10:30:48,718 - health_coach - INFO - RAG tool called with query: How can i manage my stress level...
+2025-11-27 10:30:48,718 - health_coach - INFO - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-27 10:30:57,009 - health_coach - INFO - Embedding model loaded successfully
+2025-11-27 10:30:57,074 - health_coach - INFO - RAG tool retrieved 3 documents
+2025-11-27 10:30:57,074 - health_coach - INFO - Ontology tool called for entity: sleep
+2025-11-27 10:30:57,074 - health_coach - INFO - Building health ontology graph
+2025-11-27 10:30:57,074 - health_coach - INFO - Ontology built with 25 nodes and 41 edges
+2025-11-27 10:30:57,074 - health_coach - INFO - Ontology query returned 70 characters
+2025-11-27 10:30:57,074 - health_coach - INFO - Retriever reasoning generated: 1373 chars
+2025-11-27 10:30:57,081 - health_coach - INFO - Recommender node started
+2025-11-27 10:30:57,081 - health_coach - INFO - Recommendation tool called for goal: How can i manage my stress level
+2025-11-27 10:30:57,125 - health_coach - INFO - User-goal similarity: 0.326
+2025-11-27 10:30:58,419 - health_coach - INFO - Recommender reasoning generated: 2295 chars
+2025-11-27 10:30:58,419 - health_coach - INFO - Recommender node completed
+2025-11-27 10:30:58,419 - health_coach - INFO - Agent workflow completed successfully
+2025-11-27 10:31:33,875 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:31:33,900 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:31:33,900 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:31:33,925 - health_coach - INFO - Profile request for person_id 52
+2025-11-27 10:31:33,925 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:31:33,925 - health_coach - INFO - Retrieved profile for person_id 52
+2025-11-27 10:31:40,171 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:31:40,186 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:31:40,188 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:31:40,209 - health_coach - INFO - Profile request for person_id 52
+2025-11-27 10:31:40,213 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:31:40,213 - health_coach - INFO - Retrieved profile for person_id 52
+2025-11-27 10:31:40,237 - health_coach - INFO - Received query from person_id 52: How can i manage my stress level
+2025-11-27 10:31:40,237 - health_coach - INFO - Running health coach agent for person_id 52
+2025-11-27 10:31:40,237 - health_coach - INFO - User query: How can i manage my stress level
+2025-11-27 10:31:40,237 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:31:40,237 - health_coach - INFO - Retrieved profile for person_id 52
+2025-11-27 10:31:40,237 - health_coach - INFO - Analyzer node started
+2025-11-27 10:31:44,082 - health_coach - INFO - Analyzer reasoning generated: 1889 chars
+2025-11-27 10:31:44,082 - health_coach - INFO - Retriever node started
+2025-11-27 10:31:44,082 - health_coach - INFO - Identified entities: ['sleep', 'exercise', 'stress', 'heart']
+2025-11-27 10:31:44,082 - health_coach - INFO - RAG tool called with query: How can i manage my stress level...
+2025-11-27 10:31:44,101 - health_coach - INFO - RAG tool retrieved 3 documents
+2025-11-27 10:31:44,103 - health_coach - INFO - Ontology tool called for entity: sleep
+2025-11-27 10:31:44,103 - health_coach - INFO - Ontology query returned 70 characters
+2025-11-27 10:31:44,103 - health_coach - INFO - Retriever reasoning generated: 1369 chars
+2025-11-27 10:31:44,103 - health_coach - INFO - Recommender node started
+2025-11-27 10:31:44,105 - health_coach - INFO - Recommendation tool called for goal: How can i manage my stress level
+2025-11-27 10:31:44,152 - health_coach - INFO - User-goal similarity: 0.333
+2025-11-27 10:31:46,345 - health_coach - INFO - Recommender reasoning generated: 2799 chars
+2025-11-27 10:31:46,345 - health_coach - INFO - Recommender node completed
+2025-11-27 10:31:46,347 - health_coach - INFO - Agent workflow completed successfully
+2025-11-27 10:33:20,432 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:33:20,453 - health_coach - INFO - Listing all person IDs
+2025-11-27 10:33:20,456 - health_coach - INFO - Found 374 unique person IDs
+2025-11-27 10:33:20,477 - health_coach - INFO - Profile request for person_id 44
+2025-11-27 10:33:20,478 - health_coach - INFO - Retrieved 1 rows from database
+2025-11-27 10:33:20,478 - health_coach - INFO - Retrieved profile for person_id 44

@@ -99,16 +99,10 @@ with api_col1:
     # Get API info
     api_info = get_api_info()
     if api_info:
-        st.success(f"✅ Connected to API: {api_info.get('message', 'Unknown')}")
-
-        # Show endpoints in an expander
-        with st.expander("📡 Available API Endpoints", expanded=False):
-            endpoints = api_info.get('endpoints', {})
-            for endpoint, description in endpoints.items():
-                st.markdown(f"**{endpoint}**: {description}")
+        st.success(f"✅ System Ready: {api_info.get('message', 'Health Coach Active')}")
     else:
-        st.error(f"❌ Cannot connect to API at {API_BASE_URL}. Please ensure the API server is running.")
-        st.info("Start the API with: `python run_api.py`")
+        st.error("❌ System offline. Please contact support.")
+        st.stop()
 
 with api_col2:
     # Health check
@@ -132,7 +126,7 @@ try:
     person_ids = get_person_ids_from_api()
 
     if not person_ids:
-        st.sidebar.error("No users found in database. Please run data_ingestion.py first.")
+        st.sidebar.error("No user profiles available. Please contact support.")
         st.stop()
     
     # Person ID selector
@@ -170,10 +164,10 @@ try:
             for key, value in profile_data.items():
                 st.sidebar.text(f"{key}: {value}")
         else:
-            st.sidebar.error("Could not load profile")
+            st.sidebar.error("Could not load profile. Please try selecting another user.")
 
 except Exception as e:
-    st.sidebar.error(f"Error loading user data: {str(e)}")
+    st.sidebar.error("Unable to load user data. Please refresh the page.")
     logger.error(f"Sidebar error: {str(e)}")
 
 # Main content area
@@ -213,8 +207,9 @@ if submit_button:
                 result = ask_health_question_api(user_query, selected_person_id)
 
             # Check for errors
-            if "error" in result:
-                st.error(f"Error: {result['error']}")
+            if result.get("error"):
+                st.error("⚠️ We couldn't process your request at this time. Please try again or rephrase your question.")
+                logger.error(f"API Error: {result['error']}")
             else:
                 # Display results
                 st.success("Analysis complete!")
@@ -244,7 +239,7 @@ if submit_button:
                         st.text(result.get("recommender_reasoning", "No reasoning available."))
         
         except Exception as e:
-            st.error(f"An error occurred: {str(e)}")
+            st.error("⚠️ An unexpected error occurred. Please try again later.")
             logger.error(f"Streamlit query error: {str(e)}")
 
 # Footer with information
